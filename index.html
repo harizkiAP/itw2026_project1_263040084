@@ -4,99 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portofolio Harizki Abi Putranto</title>
-    <style>
-        
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f4;
-        }
 
-        header {
-            background-color: #333;
-            color: #fff;
-            padding: 1rem 0;
-            position: sticky; 
-            top: 0;
-            z-index: 1000;
-        }
-
-        nav ul {
-            list-style-type: none;
-            display: flex;
-            justify-content: center;
-            margin: 0;
-            padding: 0;
-        }
-
-        nav ul li {
-            margin: 0 1rem;
-        }
-
-        nav ul li a {
-            color: #fff;
-            text-decoration: none;
-        }
-
-        main {
-            padding: 2rem;
-        }
-
-        section {
-            margin-bottom: 4rem; 
-            padding-top: 2rem; /
-        }
-
-        .foto_profil {
-            width: 300px;
-            height: 300px;
-            aspect-ratio: 1 / 1;
-            margin: 2rem auto; 
-            display: block;   
-            border-radius: 50%;
-            object-fit: cover;
-            object-position: center;
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 0.5rem 1rem;
-            background-color: #007BFF;
-            color: #fff;
-            text-decoration: none;
-            border-radius: 5px;
-        }
-
-        .project-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1rem;
-        }
-
-        .project-card {
-            background-color: #fff;
-            padding: 1rem;
-            border-radius: 5px;
-            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
-            flex: 1 1 300px; /
-        }
-
-        .project-img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            border-radius: 5px;
-            margin-top: 1rem;
-        }
-
-        footer {
-            background-color: #333;
-            color: #fff;
-            text-align: center;
-            padding: 1rem 0;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <header>
@@ -128,7 +37,9 @@
 
         <section id="skills">
             <h2>My Skills</h2>
-                <h3>NETWORKING & INFRASTRUCTURE</h3>
+
+            <div class="cardskill">
+                <h3 class="skill-category">NETWORKING & INFRASTRUCTURE</h3>
                  <ul>
                     <li>Computer Networking</li>
                      <p>Memahami konfigurasi jaringan komputer dan dasar pengelolaan jaringan.</p>
@@ -139,8 +50,10 @@
                     <li>Virtualization</li>
                      <p>Mengenal penggunaan VirtualBox untuk menjalankan sistem operasi virtual.</p>
                 </ul>
+                </div>
 
-                <h3>PROGRAMMING & DEVELOPMENT</h3>
+
+                <h3 class="skill-category">PROGRAMMING & DEVELOPMENT</h3>
                 <ul>
                     <li>HTML & CSS</li>
                      <p>Memahami dasar pembuatan dan pengembangan tampilan website.</p>
@@ -148,7 +61,7 @@
                      <p>Menggunakan editor kode untuk menulis dan mengembangkan program.</p>
                 </ul>
             
-                <h3>ELECTRONICS & EMBEDDED SYSTEMS</h3>
+                <h3 class="skill-category">ELECTRONICS & EMBEDDED SYSTEMS</h3>
                 <ul>
                     <li>Arduino</li>
                      <p>Mengenal pemrograman mikrokontroler menggunakan Arduino IDE.</p>
@@ -158,7 +71,7 @@
                      <p>Menggunakan simulator online untuk mencoba dan mensimulasikan proyek mikrokontroler.</p>
                 </ul>
 
-                <h3>GENERAL & PRODUCTIVITY</h3>
+                <h3 class="skill-category">GENERAL & PRODUCTIVITY</h3>
                 <ul>
                     <li>Computer Assembly</li>
                      <p>Memahami komponen komputer dan proses perakitan PC.</p>
@@ -187,7 +100,7 @@
                     <p>A portfolio website showcasing my work and skills as a web developer and designer.</p>
                     <img src="assets/img/project3.png" alt="Portfolio" class="project-img">
                 </article>
-            </div>
+             </div>
         </section>
 
         <section id="contact">
@@ -201,6 +114,7 @@
                  <li>WhatsApp: <a href="https://wa.me/628138818877" target="_blank" rel="noopener noreferrer">+628138818877</a></li>
                  <li>GitHub: <a href="https://github.com/harizkiabi" target="_blank" rel="noopener noreferrer">github.com/harizkiabi</a></li>
               </ul>
+
         </section>
     </main>
 
