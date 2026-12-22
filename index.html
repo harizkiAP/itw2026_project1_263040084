@@ -1,14 +1,17 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portofolio Harizki Abi Putranto</title>
 
+    <!-- Menghubungkan file CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <!-- ===== HEADER ===== -->
     <header>
+        <!-- Menu navigasi -->
         <nav>
             <ul>
                 <li><a href="#hero">Home</a></li>
@@ -20,116 +23,138 @@
         </nav>
     </header>
 
+    <!-- ===== KONTEN UTAMA ===== -->
     <main>
+        <!-- ===== HERO: nama dan foto profil ===== -->
         <section id="hero">
             <h1>Harizki Abi Putranto</h1>
             <p>Mahasiswa Teknik Informatika</p>
+            <!-- Ukuran foto diatur di CSS pada .foto_profil -->
             <img src="assets/img/foto_profil.png" alt="Harizki Abi Putranto" class="foto_profil">
         </section>
 
+        <!-- ===== ABOUT: perkenalan diri ===== -->
         <section id="about">
-            <h2>About Me</h2>
-               <p>Halo! Saya Harizki Abi Putranto, mahasiswa Teknik Informatika yang memiliki ketertarikan pada dunia teknologi, khususnya komputer dan jaringan.</p>
-               <p>Sebelumnya, saya merupakan lulusan SMK jurusan Teknik Komputerdan Jaringan (TKJ). Selama masa sekolah, saya mempelajariberbagai hal seperti konfigurasi jaringan komputer, MikroTik,perakitan komputer, serta penggunaan berbagai perangkat lunak pendukung teknologi.</p>
-               <p>Saat ini, saya sedang melanjutkan pendidikan di bidang Teknik Informatika untuk memperluas pengetahuan dan mengembangkan kemampuan, baik dalam bidang jaringan komputer maupun pemrograman. Saya senang mempelajari hal baru, mencoba berbagai teknologi, dan terus mengembangkan diri melalui pengalaman serta proyek yang saya kerjakan.</p>
+            <h2>About</h2>
+            <p>Halo! Saya Harizki Abi Putranto, mahasiswa Teknik Informatika yang suka ngulik teknologi, terutama soal komputer dan jaringan.</p>
+            <p>Ketertarikan ini sudah saya tekuni sejak SMK di jurusan Teknik Komputer dan Jaringan (TKJ). Di sana saya belajar merakit komputer, mengonfigurasi jaringan, mengoperasikan MikroTik, dan memakai berbagai software pendukung.</p>
+            <p>Sekarang saya melanjutkan kuliah di Teknik Informatika supaya bisa mendalami jaringan sekaligus mengasah kemampuan pemrograman. Saya senang mencoba hal baru, dan lewat setiap proyek yang saya kerjakan, selalu ada saja yang bisa saya pelajari.</p>
         </section>
 
+        <!-- ===== SKILLS: daftar keahlian ===== -->
         <section id="skills">
-            <h2>My Skills</h2>
-             <div class="skill-list">
+            <h2>Skills</h2>
+            <div class="skill-list">
 
-              <div class="skill-card">
-                <h3 class="skill-category">NETWORKING & INFRASTRUCTURE</h3>
-                 <ul>
-                    <li>Computer Networking</li>
-                     <p>Memahami konfigurasi jaringan komputer dan dasar pengelolaan jaringan.</p>
-                    <li>Mikrotik</li>
-                     <p>Memiliki pengalaman menggunakan MikroTik untuk konfigurasi jaringan.</p>
-                    <li>Cisco Packet Tracer</li>
-                     <p>Menggunakan simulasi jaringan untuk mempelajari dan merancang topologi jaringan komputer.</p>
-                    <li>Virtualization</li>
-                     <p>Mengenal penggunaan VirtualBox untuk menjalankan sistem operasi virtual.</p>
-                 </ul>
-              </div>
+                <!-- Kartu 1: Networking -->
+                <div class="skill-card">
+                    <h3 class="skill-category">NETWORKING &amp; INFRASTRUCTURE</h3>
+                    <ul>
+                        <li>Computer Networking
+                            <p>Memahami konfigurasi jaringan komputer dan dasar pengelolaan jaringan.</p></li>
+                        <li>Mikrotik
+                            <p>Memiliki pengalaman menggunakan MikroTik untuk konfigurasi jaringan.</p></li>
+                        <li>Cisco Packet Tracer
+                            <p>Menggunakan simulasi jaringan untuk mempelajari dan merancang topologi jaringan komputer.</p></li>
+                        <li>Virtualization
+                            <p>Mengenal penggunaan VirtualBox untuk menjalankan sistem operasi virtual.</p></li>
+                    </ul>
+                </div>
 
-              <div class="skill-card">
-                <h3 class="skill-category">PROGRAMMING & DEVELOPMENT</h3>
-                 <ul>
-                    <li>HTML & CSS</li>
-                     <p>Memahami dasar pembuatan dan pengembangan tampilan website.</p>
-                    <li>Visual Studio Code</li>
-                     <p>Menggunakan editor kode untuk menulis dan mengembangkan program.</p>
-                 </ul>
-              </div>
+                <!-- Kartu 2: Programming -->
+                <div class="skill-card">
+                    <h3 class="skill-category">PROGRAMMING &amp; DEVELOPMENT</h3>
+                    <ul>
+                        <li>HTML &amp; CSS
+                            <p>Memahami dasar pembuatan dan pengembangan tampilan website.</p></li>
+                        <li>Visual Studio Code
+                            <p>Menggunakan editor kode untuk menulis dan mengembangkan program.</p></li>
+                    </ul>
+                </div>
 
-              <div class="skill-card">
-                <h3 class="skill-category">ELECTRONICS & EMBEDDED SYSTEMS</h3>
-                 <ul>
-                    <li>Arduino</li>
-                     <p>Mengenal pemrograman mikrokontroler menggunakan Arduino IDE.</p>
-                    <li>KiCad</li>
-                     <p>Mengenal perancangan rangkaian elektronik dan desain PCB.</p>
-                    <li>Wokwi</li>
-                     <p>Menggunakan simulator online untuk mencoba dan mensimulasikan proyek mikrokontroler.</p>
-                 </ul>
-              </div>
+                <!-- Kartu 3: Electronics -->
+                <div class="skill-card">
+                    <h3 class="skill-category">ELECTRONICS &amp; EMBEDDED SYSTEMS</h3>
+                    <ul>
+                        <li>Arduino
+                            <p>Mengenal pemrograman mikrokontroler menggunakan Arduino IDE.</p></li>
+                        <li>KiCad
+                            <p>Mengenal perancangan rangkaian elektronik dan desain PCB.</p></li>
+                        <li>Wokwi
+                            <p>Menggunakan simulator online untuk mencoba dan mensimulasikan proyek mikrokontroler.</p></li>
+                    </ul>
+                </div>
 
-              <div class="skill-card">
-                <h3 class="skill-category">GENERAL & PRODUCTIVITY</h3>
-                 <ul>
-                    <li>Computer Assembly</li>
-                     <p>Memahami komponen komputer dan proses perakitan PC.</p>
-                    <li>Microsoft Office</li>
-                     <p>Memahami penggunaan aplikasi Microsoft Office untuk membuat dokumen, presentasi, dan spreadsheet.</p>
-                 </ul>
-              </div>
-              
+                <!-- Kartu 4: General -->
+                <div class="skill-card">
+                    <h3 class="skill-category">GENERAL &amp; PRODUCTIVITY</h3>
+                    <ul>
+                        <li>Computer Assembly
+                            <p>Memahami komponen komputer dan proses perakitan PC.</p></li>
+                        <li>Microsoft Office
+                            <p>Memahami penggunaan aplikasi Microsoft Office untuk membuat dokumen, presentasi, dan spreadsheet.</p></li>
+                    </ul>
+                </div>
+            </div>
         </section>
 
+        <!-- ===== PROJECTS: 3 baris, foto di atas dan teks di bawah ===== -->
         <section id="projects">
             <h2>Projects</h2>
             <div class="project-list">
-                <article class="project-card">
-                    <h3>Kotak Tabungan Digital</h3>
-                    <p>Kotak tabungan digital yang berfungsi sebagai tempat penyimpanan uang dan menampilkan jumlah tabungan uang yang tersimpan</p>
+
+                <!-- Baris 1: Project 1 (landscape) -->
+                <article class="project-card landscape">
+                    <!-- Foto di atas -->
                     <img src="assets/img/portofolio_1.jpeg" alt="Kotak Tabungan Digital" class="project-img">
+                    <!-- Teks di bawah -->
+                    <div class="project-info">
+                        <h3>Kotak Tabungan Digital</h3>
+                        <p>Kotak tabungan digital yang berfungsi sebagai tempat penyimpanan uang dan menampilkan jumlah tabungan uang yang tersimpan.</p>
+                    </div>
                 </article>
 
-                <article class="project-card">
-                    <h3>Instalasi dan Konfigurasi Virtualmin pada Ubuntu Server</h3>
-                    <p>Proyek ini berfokus pada instalasi dan konfigurasi Virtualmin sebagai solusi manajemen web server.</p>
+                <!-- Baris 2: Project 2 (landscape) -->
+                <article class="project-card landscape">
                     <img src="assets/img/portofolio_2.png" alt="Virtualmin" class="project-img">
+                    <div class="project-info">
+                        <h3>Instalasi dan Konfigurasi Virtualmin pada Ubuntu Server</h3>
+                        <p>Proyek ini berfokus pada instalasi dan konfigurasi Virtualmin sebagai solusi manajemen web server.</p>
+                    </div>
                 </article>
 
-                <article class="project-card">
-                    <h3>Portfolio Website</h3>
-                    <p>A portfolio website showcasing my work and skills as a web developer and designer.</p>
+                <!-- Baris 3: Project 3 (potrait) -->
+                <article class="project-card portrait">
+                    <!-- Video Instagram di atas -->
                     <div class="instagram-video">
-                     <iframe
-                     src="https://www.instagram.com/reel/DMELzGGzgB4/embed"
-                     width="100%"
-                     height="500"
-                     frameborder="0"
-                     scrolling="no"
-                     allowtransparency="true">
-                     </iframe>
-                     </div>
+                        <iframe
+                            src="https://www.instagram.com/reel/DMELzGGzgB4/embed"
+                            title="Video Talent Content"
+                            scrolling="no"
+                            allowtransparency="true">
+                        </iframe>
+                    </div>
+                    <!-- Teks di bawah -->
+                    <div class="project-info">
+                        <h3>Talent Content</h3>
+                        <p>Berperan sebagai talent konten selama PKL di Tikomdik, sambil mengasah kepercayaan diri, komunikasi, dan kerja sama tim.</p>
+                    </div>
                 </article>
             </div>
         </section>
 
+        <!-- ===== CONTACT: kontak yang bisa dihubungi ===== -->
         <section id="contact">
             <h2>Contact Me</h2>
-             <p>Jika ingin berdiskusi atau sekadar berkenalan, jangan ragu untuk menghubungi saya melalui kontak berikut.</p>
-              <ul>
-                 <li>Email: <a href="mailto:harizkiabiputranto@gmail.com">harizkiabiputranto@gmail.com</a></li>
-
-                 <li>GitHub: <a href="https://github.com/harizkiabi" target="_blank" rel="noopener noreferrer">github.com/harizkiabi</a></li>
-              </ul>
-
+            <p>Mau ngobrol, diskusi, atau sekadar kenalan? Jangan sungkan hubungi saya lewat kontak di bawah ini, ya.</p>
+            <ul>
+                <li>Email: <a href="mailto:harizkiabiputranto@gmail.com">harizkiabiputranto@gmail.com</a></li>
+                <li>GitHub: <a href="https://github.com/harizkiAP" target="_blank" rel="noopener noreferrer">github.com/harizkiAP</a></li>
+            </ul>
         </section>
     </main>
 
+    <!-- ===== FOOTER ===== -->
     <footer>
         <p>&copy; 2026 Harizki Abi Putranto. All rights reserved.</p>
     </footer>

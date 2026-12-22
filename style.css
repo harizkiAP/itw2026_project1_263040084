@@ -1,4 +1,4 @@
-/* --- Konfigurasi Dasar --- */
+/* ===== DASAR & DARK MODE ===== */
 html {
     scroll-behavior: smooth;
 }
@@ -7,32 +7,33 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     margin: 0;
     padding: 0;
-    background-color: #f4f4f4;
+    background-color: #000000; /* Hitam pekat */
+    color: #ffffff;            /* Teks putih */
     line-height: 1.6;
-    color: #333;
 }
 
-/* --- Header & Navigasi --- */
+/* ===== HEADER (menempel di atas) ===== */
 header {
-    background-color: #333;
-    color: #fff;
-    padding: 1rem 0;
+    background-color: #111111;
+    padding: 25px 0;
     position: sticky;
     top: 0;
     z-index: 1000;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    border-bottom: 1px solid #333;
 }
 
+/* ===== NAVIGASI ===== */
 nav ul {
     list-style-type: none;
     display: flex;
+    flex-wrap: wrap; /* Menu turun ke bawah jika layar sempit */
     justify-content: center;
     margin: 0;
     padding: 0;
 }
 
 nav ul li {
-    margin: 0 1rem;
+    margin: 0 16px;
 }
 
 nav ul li a {
@@ -46,147 +47,157 @@ nav ul li a:hover {
     color: #007BFF;
 }
 
-/* --- Konten Utama --- */
+/* ===== KONTEN UTAMA ===== */
 main {
-    padding: 2rem;
-    max-width: 1000px;
+    padding: 32px;
+    max-width: 1100px;
     margin: auto;
 }
 
 section {
-    margin-bottom: 4rem;
-    padding-top: 2rem;
+    margin-bottom: 80px;
+    padding-top: 32px;
+    scroll-margin-top: 80px; /* Judul tidak tertutup header */
 }
 
 h1, h2 {
-    color: #222;
-    border-bottom: 2px solid #007BFF;
-    display: inline-block;
-    margin-bottom: 1.5rem;
+    color: #fff;
+    border-left: 5px solid #007BFF;
+    padding-left: 16px;
+    margin-bottom: 32px;
 }
 
-/* --- Hero Section --- */
+/* ===== HERO ===== */
 #hero {
     text-align: center;
-    padding: 3rem 0;
+    padding: 64px 0;
 }
 
 #hero h1 {
-    border-bottom: none; /* Hilangkan garis bawah khusus h1 hero */
-    display: block;
+    border-left: none;
 }
 
+/* ===== FOTO PROFIL (diperbesar) ===== */
 .foto_profil {
-    width: 250px;
-    height: 250px;
-    margin: 2rem auto;
+    width: 340px;        /* Ubah angka ini untuk mengatur ukuran */
+    max-width: 80%;      /* Agar tidak kebesaran di HP */
+    aspect-ratio: 1 / 1; /* Tetap bulat sempurna */
+    margin: 32px auto;
     border-radius: 50%;
     object-fit: cover;
     display: block;
-    border: 5px solid #fff;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    border: 4px solid #007BFF;
+    box-shadow: 0 0 30px rgba(0, 123, 255, 0.35);
+    background-color: #fff;
 }
 
-.btn {
-    display: inline-block;
-    padding: 0.7rem 1.5rem;
-    background-color: #007BFF;
-    color: #fff;
-    text-decoration: none;
-    border-radius: 5px;
-    transition: background 0.3s;
+/* ===== SKILLS (2 kolom) ===== */
+.skill-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
 }
 
-.btn:hover {
-    background-color: #0056b3;
+.skill-card {
+    padding: 24px;
 }
 
-/* --- LOGIKA KOTAK (Shared Card System) --- */
-/* Digunakan oleh .skill-list dan .project-list */
-.skill-list, 
+.skill-category {
+    color: #007BFF;
+    margin-top: 0;
+}
+
+/* ===== TAMPILAN KOTAK (skills & projects) ===== */
+.skill-card,
+.project-card {
+    background-color: #111111;
+    border: 1px solid #333;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+}
+
+/* Efek mengapung saat kursor diarahkan */
+.skill-card:hover,
+.project-card:hover {
+    transform: translateY(-10px);
+    border-color: #007BFF;
+    box-shadow: 0 10px 30px rgba(0, 123, 255, 0.2);
+}
+
+/* ===== PROJECTS (1 kolom = 3 baris) ===== */
 .project-list {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: 1fr;
+    gap: 32px;
 }
 
-/* Gaya Kotak untuk Skill dan Project */
-.skill-card, 
+/* Foto di atas, teks di bawah */
 .project-card {
-    background-color: #fff;
-    padding: 1.5rem;
-    border-radius: 8px;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-    transition: transform 0.3s;
-}
-
-.skill-card:hover, 
-.project-card:hover {
-    transform: translateY(-5px);
-}
-
-/* --- Pengaturan Internal Kotak Skill --- */
-.skill-category {
-    margin-top: 0;
-    color: #007BFF;
-    font-size: 1.1rem;
-    text-transform: uppercase;
-}
-
-.skill-card ul {
-    padding-left: 1.2rem;
-    margin: 0;
-}
-
-.skill-card li {
-    margin-bottom: 0.5rem;
-}
-
-.skill-card p {
-    font-size: 0.9rem;
-    color: #666;
-    margin: 0 0 1rem 0;
-}
-
-/* --- Pengaturan Internal Kotak Project --- */
-.project-img {
-    width: 100%;
-    height: 200px;
-    object-fit: cover;
-    border-radius: 5px;
-    margin-top: 1rem;
-}
-
-.instagram-video {
-    margin-top: 1rem;
-    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
     overflow: hidden;
 }
 
-/* --- Contact Section --- */
-#contact ul {
-    list-style: none;
-    padding: 0;
+/* Project 1 & 2: landscape */
+.project-card.landscape {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto; /* Posisi di tengah */
 }
 
-#contact ul li {
-    margin-bottom: 0.8rem;
+.project-img {
+    width: 100%;
+    aspect-ratio: 16 / 9; /* Bentuk foto landscape */
+    object-fit: cover;
+    transition: transform 0.5s ease;
 }
 
+.project-card:hover .project-img {
+    transform: scale(1.05);
+}
+
+/* Project 3: potrait */
+.project-card.portrait {
+    width: 100%;
+    max-width: 400px; /* Lebih ramping agar berbentuk tegak */
+    margin: 0 auto;
+}
+
+.instagram-video iframe {
+    display: block;
+    width: 100%;
+    height: 600px; /* Tinggi video */
+    border: 0;
+}
+
+/* Teks di bawah foto/video */
+.project-info {
+    position: relative; /* Teks tidak tertutup foto saat zoom */
+    background-color: #111111;
+    padding: 24px;
+}
+
+.project-info h3 {
+    margin-top: 0;
+}
+
+/* ===== CONTACT ===== */
 #contact a {
     color: #007BFF;
     text-decoration: none;
 }
 
-#contact a:hover {
-    text-decoration: underline;
+/* ===== FOOTER ===== */
+footer {
+    background-color: #111111;
+    padding: 32px 0;
+    text-align: center;
+    border-top: 1px solid #333;
 }
 
-/* --- Footer --- */
-footer {
-    background-color: #333;
-    color: #fff;
-    text-align: center;
-    padding: 1.5rem 0;
-    margin-top: 2rem;
+/* ===== TAMPILAN HP ===== */
+@media (max-width: 768px) {
+    .skill-list {
+        grid-template-columns: 1fr;
+    }
 }
