@@ -1,147 +1,192 @@
-    html {
-      scroll-behavior: smooth;
-    }
+/* --- Konfigurasi Dasar --- */
+html {
+    scroll-behavior: smooth;
+}
 
-    body {
-      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-      margin: 0;
-      padding: 0;
-      background-color: #f4f4f4;
-      line-height: 1.6;
-      color: #333;
-    }
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    line-height: 1.6;
+    color: #333;
+}
 
-    header {
-      background-color: #333;
-      color: #fff;
-      padding: 1rem 0;
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
-    }
+/* --- Header & Navigasi --- */
+header {
+    background-color: #333;
+    color: #fff;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
 
-    nav ul {
-      list-style-type: none;
-      display: flex;
-      justify-content: center;
-      margin: 0;
-      padding: 0;
-    }
+nav ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 0;
+}
 
-    nav ul li {
-      margin: 0 1rem;
-    }
+nav ul li {
+    margin: 0 1rem;
+}
 
-    nav ul li a {
-      color: #fff;
-      text-decoration: none;
-      font-weight: bold;
-      transition: color 0.3s;
-    }
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
 
-    nav ul li a:hover {
-      color: #007BFF;
-    }
+nav ul li a:hover {
+    color: #007BFF;
+}
 
-    /* Konten Utama */
-    main {
-      padding: 2rem;
-      max-width: 1000px;
-      margin: auto;
-    }
+/* --- Konten Utama --- */
+main {
+    padding: 2rem;
+    max-width: 1000px;
+    margin: auto;
+}
 
-    section {
-      margin-bottom: 4rem;
-      padding-top: 2rem;
-    }
+section {
+    margin-bottom: 4rem;
+    padding-top: 2rem;
+}
 
-    h1, h2 {
-      color: #222;
-    }
+h1, h2 {
+    color: #222;
+    border-bottom: 2px solid #007BFF;
+    display: inline-block;
+    margin-bottom: 1.5rem;
+}
 
-    /* Hero Section */
-    #hero {
-      text-align: center;
-      padding: 3rem 0;
-    }
+/* --- Hero Section --- */
+#hero {
+    text-align: center;
+    padding: 3rem 0;
+}
 
-    .foto_profil {
-      width: 250px;
-      height: 250px;
-      margin: 2rem auto;
-      border-radius: 50%;
-      object-fit: cover;
-      display: block;
-      border: 5px solid #fff;
-      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    }
+#hero h1 {
+    border-bottom: none; /* Hilangkan garis bawah khusus h1 hero */
+    display: block;
+}
 
-    .btn {
-      display: inline-block;
-      padding: 0.7rem 1.5rem;
-      background-color: #007BFF;
-      color: #fff;
-      text-decoration: none;
-      border-radius: 5px;
-      transition: background 0.3s;
-    }
+.foto_profil {
+    width: 250px;
+    height: 250px;
+    margin: 2rem auto;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    border: 5px solid #fff;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
 
-    .btn:hover {
-      background-color: #0056b3;
-    }
+.btn {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    background-color: #007BFF;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
 
-    /* Project Section */
-    .project-list {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-      gap: 1.5rem;
-    }
+.btn:hover {
+    background-color: #0056b3;
+}
 
-    .project-card {
-      background-color: #fff;
-      padding: 1.5rem;
-      border-radius: 8px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-      transition: transform 0.3s;
-    }
+/* --- LOGIKA KOTAK (Shared Card System) --- */
+/* Digunakan oleh .skill-list dan .project-list */
+.skill-list, 
+.project-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
 
-    .project-card:hover {
-      transform: translateY(-5px);
-    }
+/* Gaya Kotak untuk Skill dan Project */
+.skill-card, 
+.project-card {
+    background-color: #fff;
+    padding: 1.5rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s;
+}
 
-    .project-img {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-      border-radius: 5px;
-      margin-top: 1rem;
-    }
+.skill-card:hover, 
+.project-card:hover {
+    transform: translateY(-5px);
+}
 
-    /* Contact Section */
-    #contact ul {
-      list-style: none;
-      padding: 0;
-    }
+/* --- Pengaturan Internal Kotak Skill --- */
+.skill-category {
+    margin-top: 0;
+    color: #007BFF;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+}
 
-    #contact ul li {
-      margin-bottom: 0.8rem;
-    }
+.skill-card ul {
+    padding-left: 1.2rem;
+    margin: 0;
+}
 
-    #contact a {
-      color: #007BFF;
-      text-decoration: none;
-    }
+.skill-card li {
+    margin-bottom: 0.5rem;
+}
 
-    #contact a:hover {
-      text-decoration: underline;
-    }
+.skill-card p {
+    font-size: 0.9rem;
+    color: #666;
+    margin: 0 0 1rem 0;
+}
 
-    /* Footer */
-    footer {
-      background-color: #333;
-      color: #fff;
-      text-align: center;
-      padding: 1.5rem 0;
-      margin-top: 2rem;
-    }
+/* --- Pengaturan Internal Kotak Project --- */
+.project-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-top: 1rem;
+}
+
+.instagram-video {
+    margin-top: 1rem;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+/* --- Contact Section --- */
+#contact ul {
+    list-style: none;
+    padding: 0;
+}
+
+#contact ul li {
+    margin-bottom: 0.8rem;
+}
+
+#contact a {
+    color: #007BFF;
+    text-decoration: none;
+}
+
+#contact a:hover {
+    text-decoration: underline;
+}
+
+/* --- Footer --- */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 1.5rem 0;
+    margin-top: 2rem;
+}
