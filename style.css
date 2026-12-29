@@ -187,6 +187,32 @@ h1, h2 {
     text-decoration: none;
 }
 
+.form-kontak {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 450px;
+  margin: 20px auto;
+  text-align: left;
+}
+
+.form-kontak input,
+.form-kontak textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.form-kontak button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
 /* ===== FOOTER ===== */
 footer {
     background-color: #111111;

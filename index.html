@@ -27,10 +27,10 @@
     <main>
         <!-- ===== HERO: nama dan foto profil ===== -->
         <section id="hero">
-            <h1>Harizki Abi Putranto</h1>
-            <p>Mahasiswa Teknik Informatika</p>
             <!-- Ukuran foto diatur di CSS pada .foto_profil -->
             <img src="assets/img/foto_profil.png" alt="Harizki Abi Putranto" class="foto_profil">
+            <h1>Harizki Abi Putranto</h1>
+            <p>Mahasiswa Teknik Informatika</p>
         </section>
 
         <!-- ===== ABOUT: perkenalan diri ===== -->
@@ -151,6 +151,16 @@
                 <li>Email: <a href="mailto:harizkiabiputranto@gmail.com">harizkiabiputranto@gmail.com</a></li>
                 <li>GitHub: <a href="https://github.com/harizkiAP" target="_blank" rel="noopener noreferrer">github.com/harizkiAP</a></li>
             </ul>
+
+            <form class="form-kontak" onsubmit="event.preventDefault();">
+                <label for="nama">Nama</label>
+                <input type="text" id="nama" placeholder="Nama">
+                <label for="kontak">Email atau No. Telepon</label>
+                <input type="text" id="kontak" placeholder="Email atau nomor telepon">
+                <label for="pesan">Pesan atau Masukan</label>
+                <textarea id="pesan" rows="5" placeholder="Tulis pesanmu di sini"></textarea>
+                <button type="submit">Kirim Pesan</button>
+            </form>
         </section>
     </main>
 
